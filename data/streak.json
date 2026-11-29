@@ -3947,7 +3947,7 @@
     "date": "2026-11-29",
     "goal": 10000,
     "goal_date": "2027-11-29",
-    "last_year_total": 9838,
+    "last_year_total": 9839,
     "longest_streak": 70,
     "needed_per_day": 27.4,
     "per_day": {
@@ -3993,7 +3993,7 @@
         }
       ],
       "target": 100,
-      "today_provisional": 10,
+      "today_provisional": 11,
       "window_30": [
         "2026-10-30",
         "2026-11-28"
@@ -4002,7 +4002,7 @@
       "zero_days_7": 0
     },
     "private_hidden": 0,
-    "today": 10,
+    "today": 11,
     "user": "ducdg88",
     "zero_days_last_30": 0
   }
