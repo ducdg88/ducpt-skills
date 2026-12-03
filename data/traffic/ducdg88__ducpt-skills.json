@@ -473,6 +473,12 @@
       "unique_clones": 18,
       "unique_views": 1,
       "views": 1
+    },
+    "2026-12-01": {
+      "clones": 33,
+      "unique_clones": 25,
+      "unique_views": 0,
+      "views": 0
     }
   },
   "referrers": {
@@ -750,6 +756,10 @@
     },
     "2026-12-02": {
       "ducpt.com": 3,
+      "github.com": 7,
+      "t.co": 15
+    },
+    "2026-12-03": {
       "github.com": 7,
       "t.co": 15
     }
