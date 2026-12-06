@@ -509,6 +509,12 @@
       "unique_clones": 4,
       "unique_views": 1,
       "views": 1
+    },
+    "2026-12-04": {
+      "clones": 3,
+      "unique_clones": 2,
+      "unique_views": 0,
+      "views": 0
     }
   },
   "referrers": {
@@ -879,6 +885,10 @@
     "2026-12-05": {
       "ducpt.com": 4,
       "youtube.com": 12
+    },
+    "2026-12-06": {
+      "ducpt.com": 3,
+      "youtube.com": 7
     }
   },
   "repo": "ducdg88/pro-video-downloader"
