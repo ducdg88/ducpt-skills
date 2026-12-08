@@ -521,6 +521,12 @@
       "unique_clones": 2,
       "unique_views": 0,
       "views": 0
+    },
+    "2026-12-06": {
+      "clones": 1,
+      "unique_clones": 1,
+      "unique_views": 0,
+      "views": 0
     }
   },
   "referrers": {
@@ -897,6 +903,10 @@
       "youtube.com": 7
     },
     "2026-12-07": {
+      "ducpt.com": 3,
+      "youtube.com": 6
+    },
+    "2026-12-08": {
       "ducpt.com": 3,
       "youtube.com": 6
     }
