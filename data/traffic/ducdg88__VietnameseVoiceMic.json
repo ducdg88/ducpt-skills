@@ -539,6 +539,12 @@
       "unique_clones": 0,
       "unique_views": 0,
       "views": 0
+    },
+    "2026-12-09": {
+      "clones": 0,
+      "unique_clones": 0,
+      "unique_views": 1,
+      "views": 2
     }
   },
   "referrers": {
@@ -711,6 +717,10 @@
     },
     "2026-12-11": {
       "Google": 1
+    },
+    "2026-12-12": {
+      "Google": 1,
+      "github.com": 1
     }
   },
   "repo": "ducdg88/VietnameseVoiceMic"
