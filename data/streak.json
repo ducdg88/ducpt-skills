@@ -5110,5 +5110,70 @@
     "today": 7,
     "user": "ducdg88",
     "zero_days_last_30": 0
+  },
+  "2026-12-17": {
+    "avg_per_day": 36.8,
+    "current_streak": 88,
+    "date": "2026-12-17",
+    "goal": 10000,
+    "goal_date": "2027-12-17",
+    "last_year_total": 11711,
+    "longest_streak": 88,
+    "needed_per_day": 27.4,
+    "per_day": {
+      "avg_30": 123.6,
+      "avg_7": 105.0,
+      "by_type_30": {
+        "commits": 3696,
+        "issues": 0,
+        "private_hidden": 0,
+        "pull_requests": 2,
+        "repositories": 11,
+        "reviews": 0
+      },
+      "days_at_target_30": 13,
+      "last_7": [
+        {
+          "count": 39,
+          "date": "2026-12-10"
+        },
+        {
+          "count": 47,
+          "date": "2026-12-11"
+        },
+        {
+          "count": 89,
+          "date": "2026-12-12"
+        },
+        {
+          "count": 30,
+          "date": "2026-12-13"
+        },
+        {
+          "count": 306,
+          "date": "2026-12-14"
+        },
+        {
+          "count": 71,
+          "date": "2026-12-15"
+        },
+        {
+          "count": 153,
+          "date": "2026-12-16"
+        }
+      ],
+      "target": 100,
+      "today_provisional": 8,
+      "window_30": [
+        "2026-11-17",
+        "2026-12-16"
+      ],
+      "zero_days_30": 0,
+      "zero_days_7": 0
+    },
+    "private_hidden": 0,
+    "today": 8,
+    "user": "ducdg88",
+    "zero_days_last_30": 0
   }
 }
