@@ -581,6 +581,24 @@
       "unique_clones": 1,
       "unique_views": 1,
       "views": 1
+    },
+    "2026-12-16": {
+      "clones": 2,
+      "unique_clones": 2,
+      "unique_views": 0,
+      "views": 0
+    },
+    "2026-12-17": {
+      "clones": 4,
+      "unique_clones": 4,
+      "unique_views": 0,
+      "views": 0
+    },
+    "2026-12-18": {
+      "clones": 0,
+      "unique_clones": 0,
+      "unique_views": 0,
+      "views": 0
     }
   },
   "referrers": {
@@ -1005,6 +1023,10 @@
       "ducpt.com": 1,
       "github.com": 4,
       "youtube.com": 6
+    },
+    "2026-12-20": {
+      "github.com": 4,
+      "youtube.com": 1
     }
   },
   "repo": "ducdg88/pro-video-downloader"
