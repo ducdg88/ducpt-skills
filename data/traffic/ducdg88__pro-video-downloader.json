@@ -623,6 +623,12 @@
       "unique_clones": 4,
       "unique_views": 0,
       "views": 0
+    },
+    "2026-12-23": {
+      "clones": 0,
+      "unique_clones": 0,
+      "unique_views": 2,
+      "views": 3
     }
   },
   "referrers": {
@@ -1067,6 +1073,10 @@
     "2026-12-24": {
       "github.com": 4,
       "youtube.com": 1
+    },
+    "2026-12-25": {
+      "github.com": 2,
+      "youtube.com": 4
     }
   },
   "repo": "ducdg88/pro-video-downloader"
