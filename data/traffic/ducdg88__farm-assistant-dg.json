@@ -623,6 +623,18 @@
       "unique_clones": 0,
       "unique_views": 1,
       "views": 1
+    },
+    "2026-12-23": {
+      "clones": 2,
+      "unique_clones": 2,
+      "unique_views": 0,
+      "views": 0
+    },
+    "2026-12-24": {
+      "clones": 0,
+      "unique_clones": 0,
+      "unique_views": 0,
+      "views": 0
     }
   },
   "referrers": {
@@ -864,6 +876,9 @@
       "coccoc.com": 1
     },
     "2026-12-25": {
+      "coccoc.com": 1
+    },
+    "2026-12-26": {
       "coccoc.com": 1
     }
   },
