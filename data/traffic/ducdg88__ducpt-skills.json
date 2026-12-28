@@ -623,6 +623,12 @@
       "unique_clones": 40,
       "unique_views": 12,
       "views": 16
+    },
+    "2026-12-26": {
+      "clones": 58,
+      "unique_clones": 35,
+      "unique_views": 4,
+      "views": 7
     }
   },
   "referrers": {
@@ -1001,6 +1007,12 @@
     "2026-12-27": {
       "Google": 1,
       "github.com": 6,
+      "kagi.com": 1,
+      "t.co": 2
+    },
+    "2026-12-28": {
+      "Google": 2,
+      "github.com": 8,
       "kagi.com": 1,
       "t.co": 2
     }

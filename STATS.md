@@ -1,6 +1,6 @@
 # Stats
 
-Updated 2026-12-27 by `scripts/daily_snapshot.py`. Numbers come from the GitHub API.
+Updated 2026-12-28 by `scripts/daily_snapshot.py`. Numbers come from the GitHub API.
 
 ## Daily target: 100 contributions
 
@@ -8,40 +8,40 @@ Closed GitHub days (UTC). A day is final after 07:00 Vietnam time.
 
 | Day | Contributions | Target met |
 |---|---|---|
-| 2026-12-20 | 1 | no |
 | 2026-12-21 | 1 | no |
 | 2026-12-22 | 1 | no |
 | 2026-12-23 | 1 | no |
 | 2026-12-24 | 1 | no |
 | 2026-12-25 | 7 | no |
 | 2026-12-26 | 6 | no |
+| 2026-12-27 | 1 | no |
 
 | Metric | Value |
 |---|---|
 | Average, last 7 days | 2.6 |
-| Average, last 30 days | 69.0 |
+| Average, last 30 days | 67.3 |
 | Days at target, last 30 | 7 |
 | Zero days, last 7 / 30 | 0 / 0 |
-| By type, last 30 days | commits 49, pull_requests 1, issues 0, reviews 0, repositories 2, private_hidden 2019 |
+| By type, last 30 days | commits 49, pull_requests 1, issues 0, reviews 0, repositories 2, private_hidden 1968 |
 
 ## Contribution streak
 
 | Metric | Value |
 |---|---|
-| Contributions, last 365 days | 11793 (+11368 private hidden) |
-| Current streak | 97 days |
-| Longest streak | 97 days |
+| Contributions, last 365 days | 11794 (+11368 private hidden) |
+| Current streak | 98 days |
+| Longest streak | 98 days |
 | Zero days, last 30 | 1 |
-| Goal | 10000 by 2027-12-27, needs 27.4 per day |
+| Goal | 10000 by 2027-12-28, needs 27.4 per day |
 
 ## Repository traffic, last 30 days
 
 | Repo | Views | Unique | Clones | Top referrers |
 |---|---|---|---|---|
-| ducdg88/ducpt-skills | 65 | 50 | 1005 | github.com 6, t.co 2, Google 1 |
+| ducdg88/ducpt-skills | 72 | 54 | 1029 | github.com 8, Google 2, t.co 2 |
 | ducdg88/verba-studio | 4 | 4 | 20 | none yet |
-| ducdg88/VietnameseVoiceMic | 10 | 7 | 22 | none yet |
-| ducdg88/WorkDeck | 0 | 0 | 31 | none yet |
-| ducdg88/pro-video-downloader | 25 | 17 | 104 | youtube.com 5, github.com 2, t.co 1 |
+| ducdg88/VietnameseVoiceMic | 10 | 7 | 23 | none yet |
+| ducdg88/WorkDeck | 0 | 0 | 32 | none yet |
+| ducdg88/pro-video-downloader | 25 | 17 | 120 | youtube.com 5, github.com 2, t.co 1 |
 | ducdg88/farm-assistant-dg | 2 | 2 | 27 | coccoc.com 1 |
 | ducdg88/bot-tai-chinh | 0 | 0 | 14 | none yet |
